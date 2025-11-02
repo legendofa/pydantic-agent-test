@@ -1,0 +1,1 @@
+# This examples folder contains interfaces and misc files which can be helpful for the implementation

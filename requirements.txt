@@ -1,0 +1,5 @@
+pydantic-ai
+faiss-cpu
+google-generativeai
+python-dotenv
+fashion-clip

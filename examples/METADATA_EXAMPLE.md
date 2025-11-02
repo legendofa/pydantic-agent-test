@@ -1,0 +1,30 @@
+# Fashion items come with metadata, this includes the following fields
+
+- Product ID
+- Category1
+- Category1 URL
+- Category2
+- Category2 URL
+- Title_ko
+- Title_en
+- Brand Name
+- Brand URL
+- Product Code
+- Season
+- Gender
+- Like
+- Rating
+- Review Count
+- Hashtags
+- Thumbnail_list
+- Net Price
+- Member Price
+- Standard Detail
+- Other Color
+- Size Table
+- Detail Text
+- Detail Img
+- Category Similar Product
+- Brand Similar Product
+- User Similar Product
+- Category
